@@ -1,0 +1,17 @@
+# Data are never committed (licensed corpora and learner text); see data/README.md
+data/*
+!data/README.md
+*.xlsx
+*.csv
+!01_lexical_profiling/results/*.csv
+
+# Generated outputs that contain essay text
+03_automated_essay_scoring/output/
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# macOS
+.DS_Store
