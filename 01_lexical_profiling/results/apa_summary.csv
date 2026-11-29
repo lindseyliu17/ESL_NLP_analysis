@@ -1,0 +1,11 @@
+exp_lvl,Variable,M,SD
+Beginner,mattr_w50,0.35,0.01
+Beginner,mtld_t72,11.57,1.04
+Beginner,ttr,0.6,0.08
+Beginner,types,60.4,15.58
+Beginner,word_count,102.65,27.79
+Proficient,mattr_w50,0.35,0.01
+Proficient,mtld_t72,11.79,0.72
+Proficient,ttr,0.62,0.09
+Proficient,types,70.85,13.54
+Proficient,word_count,115.45,23.72
